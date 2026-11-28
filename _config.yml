@@ -3,8 +3,8 @@ description: A public record of my investment decisions and the reasoning behind
 
 # Username site (username.github.io): leave both empty.
 # Project site (username.github.io/repo-name): set baseurl to "/repo-name".
-url: ""
-baseurl: ""
+url: "https://burjanz.github.io"
+baseurl: "/blog"
 
 permalink: /:year/:month/:title/
 plugins:
