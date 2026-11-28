@@ -1,0 +1,11 @@
+title: Investment Decisions
+description: A public record of my investment decisions and the reasoning behind them.
+
+# Username site (username.github.io): leave both empty.
+# Project site (username.github.io/repo-name): set baseurl to "/repo-name".
+url: ""
+baseurl: ""
+
+permalink: /:year/:month/:title/
+plugins:
+  - jekyll-feed
