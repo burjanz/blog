@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+
+  {% if page.decision or page.ticker or page.size %}
+  <dl class="summary">
+    {% if page.decision %}<div><dt>Decision</dt><dd>{{ page.decision }}</dd></div>{% endif %}
+    {% if page.ticker %}<div><dt>Ticker</dt><dd>{{ page.ticker }}</dd></div>{% endif %}
+    {% if page.size %}<div><dt>Size</dt><dd>{{ page.size }}</dd></div>{% endif %}
+  </dl>
+  {% endif %}
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>
+<p class="back"><a href="{{ '/' | relative_url }}">All decisions</a></p>
